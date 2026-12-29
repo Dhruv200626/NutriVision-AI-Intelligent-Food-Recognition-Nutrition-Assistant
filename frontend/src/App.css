@@ -1,0 +1,924 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family:
+    Inter,
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+
+  background: #f5f7f4;
+  color: #172019;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+
+/* ============================================================
+   HEADER
+   ============================================================ */
+
+.header {
+  height: 76px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 6%;
+
+  background: white;
+
+  border-bottom: 1px solid #e5e9e5;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-icon {
+  width: 42px;
+  height: 42px;
+
+  border-radius: 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #173d28;
+  color: white;
+
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.brand h1 {
+  margin: 0;
+
+  font-size: 18px;
+}
+
+.brand p {
+  margin: 2px 0 0;
+
+  color: #7b857d;
+
+  font-size: 12px;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 8px 12px;
+
+  border-radius: 30px;
+
+  background: #eef7f0;
+
+  color: #28723c;
+
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+
+  border-radius: 50%;
+
+  background: #35a853;
+}
+
+
+/* ============================================================
+   CONTAINER
+   ============================================================ */
+
+.container {
+  width: min(1180px, 90%);
+
+  margin: 0 auto;
+
+  padding: 45px 0 80px;
+}
+
+.section {
+  margin-bottom: 38px;
+}
+
+.eyebrow {
+  margin: 0 0 7px;
+
+  color: #5b8166;
+
+  font-size: 11px;
+  font-weight: 800;
+
+  letter-spacing: 1.5px;
+}
+
+h2 {
+  margin: 0;
+
+  font-size: 28px;
+  letter-spacing: -0.6px;
+}
+
+
+/* ============================================================
+   STATS
+   ============================================================ */
+
+.stats-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, 1fr);
+
+  gap: 16px;
+
+  margin-top: 20px;
+}
+
+.stat-card {
+  background: white;
+
+  border: 1px solid #e5e9e5;
+
+  border-radius: 18px;
+
+  padding: 20px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 15px;
+}
+
+.stat-icon {
+  width: 45px;
+  height: 45px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 13px;
+
+  background: #f2f5f2;
+
+  font-size: 21px;
+}
+
+.stat-label {
+  display: block;
+
+  color: #7b857d;
+
+  font-size: 12px;
+}
+
+.stat-value {
+  margin-top: 4px;
+
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.stat-value small {
+  margin-left: 4px;
+
+  color: #879088;
+
+  font-size: 11px;
+  font-weight: 500;
+}
+
+
+/* ============================================================
+   ANALYZER
+   ============================================================ */
+
+.analyzer-card {
+  background: #173d28;
+
+  color: white;
+
+  border-radius: 25px;
+
+  padding: 32px;
+
+  margin-bottom: 35px;
+}
+
+.analyzer-card .eyebrow {
+  color: #a9d0b4;
+}
+
+.analyzer-card h2 {
+  font-size: 30px;
+}
+
+.analyzer-header p:not(.eyebrow) {
+  color: #c2d1c6;
+
+  max-width: 580px;
+
+  line-height: 1.6;
+}
+
+.analyzer-grid {
+  margin-top: 28px;
+
+  display: grid;
+
+  grid-template-columns:
+    1.3fr 0.7fr;
+
+  gap: 25px;
+}
+
+
+/* ============================================================
+   UPLOAD
+   ============================================================ */
+
+.upload-area {
+  min-height: 300px;
+}
+
+.upload-box {
+  width: 100%;
+  height: 300px;
+
+  border: 2px dashed #60806b;
+
+  border-radius: 18px;
+
+  background: #204a32;
+
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  transition: 0.2s;
+}
+
+.upload-box:hover {
+  background: #275638;
+  border-color: #9fc4aa;
+}
+
+.upload-icon {
+  font-size: 45px;
+
+  margin-bottom: 8px;
+}
+
+.upload-box strong {
+  font-size: 16px;
+}
+
+.upload-box span {
+  color: #b7c9bb;
+
+  font-size: 12px;
+}
+
+.preview-container {
+  height: 300px;
+
+  position: relative;
+
+  overflow: hidden;
+
+  border-radius: 18px;
+
+  background: #102c1d;
+}
+
+.food-preview {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+}
+
+.change-button {
+  position: absolute;
+
+  right: 15px;
+  bottom: 15px;
+
+  border: none;
+
+  padding: 9px 14px;
+
+  border-radius: 10px;
+
+  background: white;
+
+  color: #173d28;
+
+  font-size: 12px;
+  font-weight: 700;
+}
+
+
+/* ============================================================
+   CONTROLS
+   ============================================================ */
+
+.controls {
+  display: flex;
+  flex-direction: column;
+
+  gap: 9px;
+
+  justify-content: center;
+}
+
+.controls label {
+  margin-top: 5px;
+
+  color: #c5d3c9;
+
+  font-size: 12px;
+}
+
+.controls select {
+  height: 43px;
+
+  padding: 0 12px;
+
+  border: 1px solid #5b7b65;
+
+  border-radius: 10px;
+
+  background: #204a32;
+
+  color: white;
+
+  outline: none;
+}
+
+.quantity-control {
+  height: 43px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  border: 1px solid #5b7b65;
+
+  border-radius: 10px;
+
+  background: #204a32;
+}
+
+.quantity-control button {
+  width: 43px;
+  height: 100%;
+
+  border: none;
+
+  background: transparent;
+
+  color: white;
+
+  font-size: 20px;
+}
+
+.quantity-control span {
+  font-weight: 700;
+}
+
+.analyze-button {
+  height: 48px;
+
+  margin-top: 15px;
+
+  border: none;
+
+  border-radius: 11px;
+
+  background: white;
+
+  color: #173d28;
+
+  font-weight: 800;
+
+  transition: 0.2s;
+}
+
+.analyze-button:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.analyze-button:disabled {
+  opacity: 0.45;
+
+  cursor: not-allowed;
+}
+
+
+/* ============================================================
+   ERROR
+   ============================================================ */
+
+.error {
+  margin-top: 18px;
+
+  padding: 12px 15px;
+
+  border-radius: 10px;
+
+  background: #632f2f;
+
+  color: #ffd4d4;
+
+  font-size: 13px;
+}
+
+
+/* ============================================================
+   RESULT
+   ============================================================ */
+
+.result-card {
+  background: white;
+
+  border: 1px solid #e5e9e5;
+
+  border-radius: 22px;
+
+  padding: 28px;
+
+  margin-bottom: 40px;
+}
+
+.result-header {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  padding-bottom: 22px;
+
+  border-bottom: 1px solid #edf0ed;
+}
+
+.confidence {
+  display: flex;
+  flex-direction: column;
+
+  align-items: flex-end;
+
+  gap: 3px;
+}
+
+.confidence span {
+  color: #7d877f;
+
+  font-size: 11px;
+}
+
+.confidence strong {
+  color: #26743c;
+
+  font-size: 23px;
+}
+
+.nutrition-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, 1fr);
+
+  gap: 12px;
+
+  margin-top: 22px;
+}
+
+.nutrition-card {
+  min-height: 120px;
+
+  padding: 16px;
+
+  border-radius: 15px;
+
+  background: #f7f9f7;
+
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+}
+
+.nutrition-icon {
+  font-size: 18px;
+}
+
+.nutrition-label {
+  margin-top: 7px;
+
+  color: #7b857d;
+
+  font-size: 11px;
+}
+
+.nutrition-card strong {
+  margin-top: 3px;
+
+  font-size: 20px;
+}
+
+.nutrition-card small {
+  color: #8b948d;
+
+  font-size: 10px;
+}
+
+
+/* ============================================================
+   PREDICTIONS
+   ============================================================ */
+
+.predictions {
+  margin-top: 25px;
+
+  max-width: 550px;
+}
+
+.predictions h3 {
+  margin: 0 0 12px;
+
+  font-size: 14px;
+}
+
+.prediction-row {
+  display: flex;
+
+  justify-content: space-between;
+
+  padding: 10px 0;
+
+  border-bottom: 1px solid #edf0ed;
+
+  color: #657068;
+
+  font-size: 13px;
+}
+
+.prediction-row strong {
+  color: #173d28;
+}
+
+
+/* ============================================================
+   HISTORY
+   ============================================================ */
+
+.history-section {
+  margin-top: 20px;
+}
+
+.history-header {
+  display: flex;
+
+  align-items: flex-end;
+
+  justify-content: space-between;
+
+  margin-bottom: 18px;
+}
+
+.clear-button {
+  border: none;
+
+  background: transparent;
+
+  color: #a94d4d;
+
+  font-size: 12px;
+
+  font-weight: 700;
+}
+
+.history-list {
+  display: flex;
+  flex-direction: column;
+
+  gap: 9px;
+}
+
+.history-item {
+  min-height: 72px;
+
+  padding: 12px 15px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 14px;
+
+  background: white;
+
+  border: 1px solid #e5e9e5;
+
+  border-radius: 15px;
+}
+
+.meal-icon {
+  width: 45px;
+  height: 45px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 12px;
+
+  background: #f3f6f3;
+
+  font-size: 21px;
+}
+
+.meal-info {
+  flex: 1;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 4px;
+}
+
+.meal-info strong {
+  font-size: 14px;
+}
+
+.meal-info span {
+  color: #89928b;
+
+  font-size: 11px;
+}
+
+.meal-calories {
+  display: flex;
+  flex-direction: column;
+
+  align-items: flex-end;
+}
+
+.meal-calories strong {
+  font-size: 15px;
+}
+
+.meal-calories span {
+  color: #8a938c;
+
+  font-size: 10px;
+}
+
+.delete-button {
+  width: 30px;
+  height: 30px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  background: #f7eeee;
+
+  color: #a94d4d;
+
+  font-size: 18px;
+}
+
+.empty {
+  padding: 55px 20px;
+
+  text-align: center;
+
+  background: white;
+
+  border: 1px solid #e5e9e5;
+
+  border-radius: 18px;
+}
+
+.empty-icon {
+  font-size: 40px;
+}
+
+.empty h3 {
+  margin: 12px 0 5px;
+}
+
+.empty p {
+  margin: 0;
+
+  color: #808981;
+
+  font-size: 13px;
+}
+
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+
+footer {
+  padding: 25px;
+
+  text-align: center;
+
+  border-top: 1px solid #e5e9e5;
+
+  color: #8a938c;
+
+  font-size: 11px;
+}
+
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+
+@media (max-width: 850px) {
+
+  .stats-grid {
+    grid-template-columns:
+      repeat(2, 1fr);
+  }
+
+  .analyzer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .nutrition-grid {
+    grid-template-columns:
+      repeat(2, 1fr);
+  }
+
+}
+
+
+@media (max-width: 550px) {
+
+  .header {
+    padding: 0 5%;
+  }
+
+  .container {
+    width: 92%;
+
+    padding-top: 30px;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .nutrition-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .analyzer-card {
+    padding: 20px;
+  }
+
+  .result-header {
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+}
+/* =========================================================
+   NUTRITION ANALYSIS
+========================================================= */
+
+.nutrition-analysis {
+    margin-top: 30px;
+    padding-top: 25px;
+    border-top: 1px solid #e5e7eb;
+}
+
+.analysis-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.analysis-header h3 {
+    margin: 5px 0 0;
+}
+
+.nutrition-score {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 100px;
+}
+
+.nutrition-score strong {
+    font-size: 36px;
+}
+
+.nutrition-score span {
+    font-size: 14px;
+    color: #777;
+}
+
+.nutrition-score small {
+    margin-top: 5px;
+    font-weight: 600;
+}
+
+.analysis-block {
+    margin-top: 25px;
+}
+
+.analysis-block h3 {
+    margin-bottom: 12px;
+}
+
+.warning,
+.tip {
+    padding: 14px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
+
+.warning {
+    background: #fff4f4;
+    border-left: 4px solid #e53935;
+}
+
+.warning p,
+.tip p {
+    margin: 5px 0 0;
+}
+
+.tip {
+    background: #f4f8ff;
+    border-left: 4px solid #4285f4;
+}
+
+.alternative {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    margin-top: 25px;
+    padding: 18px;
+    border-radius: 12px;
+    background: #f1f8f3;
+}
+
+.alternative > span {
+    font-size: 28px;
+}
+
+.alternative strong {
+    font-size: 16px;
+}
+
+.alternative p {
+    margin: 5px 0 0;
+}

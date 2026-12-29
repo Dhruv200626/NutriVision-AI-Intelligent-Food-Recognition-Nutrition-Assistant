@@ -1,0 +1,123 @@
+{
+  "burger": {
+    "small": 100,
+    "medium": 150,
+    "large": 200
+  },
+
+  "butter_naan": {
+    "small": 70,
+    "medium": 100,
+    "large": 140
+  },
+
+  "chai": {
+    "small": 150,
+    "medium": 200,
+    "large": 300
+  },
+
+  "chapati": {
+    "small": 30,
+    "medium": 40,
+    "large": 55
+  },
+
+  "chole_bhature": {
+    "small": 220,
+    "medium": 300,
+    "large": 400
+  },
+
+  "dal_makhani": {
+    "small": 150,
+    "medium": 200,
+    "large": 300
+  },
+
+  "dhokla": {
+    "small": 80,
+    "medium": 120,
+    "large": 180
+  },
+
+  "fried_rice": {
+    "small": 180,
+    "medium": 250,
+    "large": 350
+  },
+
+
+  
+  "idli": {
+    "small": 100,
+    "medium": 150,
+    "large": 220
+  },
+
+  "jalebi": {
+    "small": 60,
+    "medium": 90,
+    "large": 130
+  },
+
+  "kaathi_rolls": {
+    "small": 130,
+    "medium": 180,
+    "large": 250
+  },
+
+  "kadai_paneer": {
+    "small": 150,
+    "medium": 200,
+    "large": 300
+  },
+
+  "kulfi": {
+    "small": 50,
+    "medium": 80,
+    "large": 120
+  },
+
+  "masala_dosa": {
+    "small": 130,
+    "medium": 180,
+    "large": 250
+  },
+
+  "momos": {
+    "small": 120,
+    "medium": 180,
+    "large": 250
+  },
+
+  "paani_puri": {
+    "small": 100,
+    "medium": 150,
+    "large": 220
+  },
+
+  "pakode": {
+    "small": 80,
+    "medium": 120,
+    "large": 180
+  },
+
+  "pav_bhaji": {
+    "small": 220,
+    "medium": 300,
+    "large": 400
+  },
+
+  "pizza": {
+    "small": 120,
+    "medium": 180,
+    "large": 250
+  },
+
+  "samosa": {
+    "small": 45,
+    "medium": 60,
+    "large": 90
+  }
+}

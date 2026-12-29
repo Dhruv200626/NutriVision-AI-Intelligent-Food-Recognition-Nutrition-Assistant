@@ -1,0 +1,26 @@
+               precision    recall  f1-score   support
+
+       burger       0.98      0.96      0.97        47
+  butter_naan       0.79      0.88      0.83        50
+         chai       0.93      0.93      0.93        57
+      chapati       0.86      0.81      0.83        62
+chole_bhature       0.97      0.98      0.98        62
+  dal_makhani       0.84      0.79      0.82        48
+       dhokla       1.00      0.86      0.93        43
+   fried_rice       0.91      0.98      0.95        53
+         idli       0.96      0.94      0.95        47
+       jalebi       0.98      0.93      0.95        45
+ kaathi_rolls       0.87      0.91      0.89        44
+ kadai_paneer       0.95      0.90      0.93        62
+        kulfi       0.84      0.89      0.86        35
+  masala_dosa       0.90      0.96      0.93        47
+        momos       0.85      0.96      0.90        48
+   paani_puri       0.85      0.89      0.87        19
+       pakode       0.89      0.95      0.92        41
+    pav_bhaji       0.87      0.87      0.87        53
+        pizza       0.97      0.95      0.96        39
+       samosa       1.00      0.82      0.90        39
+
+     accuracy                           0.91       941
+    macro avg       0.91      0.91      0.91       941
+ weighted avg       0.91      0.91      0.91       941
